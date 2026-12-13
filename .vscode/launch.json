@@ -9,8 +9,7 @@
       "python": "${workspaceFolder}/.venv/bin/python",
       "cwd": "${workspaceFolder}",
       "console": "integratedTerminal",
-      "args": [],
-      "noDebug": true,
+      "args": ["--prompt", "${input:agentPrompt}"],
       "preLaunchTask": "uv: sync"
     },
     {
@@ -21,9 +20,16 @@
       "python": "${workspaceFolder}/.venv/bin/python",
       "cwd": "${workspaceFolder}",
       "console": "integratedTerminal",
-      "args": [],
+      "args": ["--prompt", "${input:agentPrompt}"],
       "justMyCode": true,
-      "preLaunchTask": "uv: sync"
+      "preLaunchTask": "uv: sync",
+    }
+  ],
+  "inputs": [
+    {
+      "id": "agentPrompt",
+      "type": "promptString",
+      "description": "Enter the prompt to pass to Claude"
     }
   ]
 }
