@@ -1,0 +1,20 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "uv: build",
+      "detail": "Build the sdist and wheel into dist/",
+      "type": "shell",
+      "command": "uv build",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "uv: sync",
+      "detail": "Install dependencies and the project into .venv",
+      "type": "shell",
+      "command": "uv sync",
+      "problemMatcher": []
+    }
+  ]
+}
