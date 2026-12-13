@@ -18,7 +18,10 @@
 		"ghcr.io/anthropics/devcontainer-features/claude-code:1": {}
 	},
 
+	"runArgs": [ "--add-host=host.docker.internal:host-gateway" ],
+
 	"forwardPorts": [ ],
+	"otherPortsAttributes": { "onAutoForward": "ignore" },
 
 	"mounts": [
 	],
